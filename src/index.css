@@ -769,7 +769,7 @@ body {
 /* Toast Notifications Container */
 .toast-container {
   position: fixed;
-  bottom: 2rem;
+  top: 5rem;
   right: 2rem;
   display: flex;
   flex-direction: column;
